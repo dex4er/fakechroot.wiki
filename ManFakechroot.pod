@@ -1,4 +1,4 @@
-fakechroot(1)
+=head1 fakechroot(1)
 
 =head1 NAME
 
