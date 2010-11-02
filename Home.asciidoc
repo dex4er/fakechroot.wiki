@@ -2,6 +2,10 @@
 
 = News =
 
+=== 2 Nov 2010 ===
+
+Wiki site moved to [[GitHub|http://github.com/fakechroot/fakechroot/wiki/Home]]
+
 === 12 Sep 2010 ===
 
 New version 2.11 is released. Fixes were made for +getpeername+(2) and +getsockname+(2) functions: +host 127.0.0.1+ command currently is working. Fixes were made for +canonicalize_file_name+(3) function: +man-db+ command currently is working. New environment variable +FAKECHROOT_AF_UNIX_PATH+ defines an optional prefix for unix sockets. Better support for [[FreeBSD|http://www.freebsd.org/]] was made.
