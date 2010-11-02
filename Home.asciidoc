@@ -30,7 +30,7 @@ New version 2.7.1 is released. It supports uClibc and older GNU libc.
 
 * [[Download]]
 * [[Documentation]] / [[ChangeLog]]
-* [[Development]] / [[ToDo]] / [[Bugs]]
+* [[Development]] / [[ToDo]]
 * [[Links]]
 
 = What is it? =
