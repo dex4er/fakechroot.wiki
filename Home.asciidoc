@@ -2,6 +2,10 @@
 
 = News =
 
+=== 10 Nov 2010 ===
+
+New version 2.12 is released. New function were made for +execlp+(3), +statfs+(2) and +statvfs+(2) functions. Better support for GNU/kFreeBSD was made.
+
 === 2 Nov 2010 ===
 
 Wiki site moved to [[GitHub|http://github.com/fakechroot/fakechroot/wiki/Home]]
