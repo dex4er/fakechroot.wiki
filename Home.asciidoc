@@ -2,6 +2,10 @@
 
 = News =
 
+=== 29 Nov 2010 ===
+
+New version 2.13 is released. Fixes were made for +realpath+(3) and +ftw+(3) functions. +apt-ftparchive+ command currently is working. Fixes were made for +canonicalize_file_name+(3), +ftw64+(3), +nftw+(3) and +nftw64+(3) functions. New functions +fts_children+(3) and +fts_read+(3) were added. Lazy dynamic symbol loading was implemented.
+
 === 10 Nov 2010 ===
 
 New version 2.12 is released. New function were made for +execlp+(3), +statfs+(2) and +statvfs+(2) functions. Better support for GNU/kFreeBSD was made.
