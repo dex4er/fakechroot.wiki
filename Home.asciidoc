@@ -2,6 +2,17 @@
 
 = News =
 
+=== Version 2.14 ===
+
+16 Dec 2010
+
+The source code was refactored: all functions was moved to separated files.
+The +opendir+(3) function is compiled only if it doesn't call other function
+internally.  It fixes +opendir+(3), +fts_open+(3) and +ftw+(3) functions.
+The +fts_*+(3) functions were reimplemented based on OpenBSD source.
+The +__opendir2+(3) function was reimplemented based on FreeBSD source.
+Fixes were made for older GNU C Library.
+
 === 29 Nov 2010 ===
 
 New version 2.13 is released. Fixes were made for +realpath+(3) and +ftw+(3) functions. +apt-ftparchive+ command currently is working. Fixes were made for +canonicalize_file_name+(3), +ftw64+(3), +nftw+(3) and +nftw64+(3) functions. New functions +fts_children+(3) and +fts_read+(3) were added. Lazy dynamic symbol loading was implemented.
