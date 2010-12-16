@@ -39,14 +39,6 @@ Project moved to [[GitHub|http://github.com/fakechroot/fakechroot]] repository (
 
 New version 2.9 is released. It fixes +getpeername+(2), +getsockname+(2), +execve+(2), +chroot+(2), +mktemp+(2) functions. New functions were added: +futimesat+(2), +bindtextdomain+(3), +inotify_add_watch+(2). +make check+ command works as expected.
 
-=== 25 Jul 2008 ===
-
-New version 2.8 is released. It fixes +__fxstatat64+(3) function and brings better support for FreeBSD.
-
-=== 17 Jul 2008 ===
-
-New version 2.7.1 is released. It supports uClibc and older GNU libc.
-
 = Wiki pages =
 
 * [[Download]]
