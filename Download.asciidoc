@@ -1,13 +1,3 @@
-= Source =
-
-The fakechroot source is available on Debian archive: [[http://ftp.debian.org/debian/pool/main/f/fakechroot/]]
-
-It can be downloaded on Debian with apt-get:
-
-```console
- $ apt-get source fakechroot
-```
-
 == Git repository ==
 
 The Git repository is hosted on [[GitHub|http://github.com/]] service and is available as [[http://github.com/fakechroot/fakechroot]] repository.
@@ -36,6 +26,13 @@ It can be installed with apt-get:
 
 ```console
  $ apt-get install fakechroot
+```
+
+The source packages are developed as LaunchPad project at [[https://launchpad.net/fakechroot]]
+and can be downloaded with bazaar:
+
+```console
+ $ bzr branch lp:fakechroot/sid
 ```
 
 == Ubuntu ==
