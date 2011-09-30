@@ -1,6 +1,14 @@
 [[http://fakechroot.alioth.debian.org/img/fakechroot_logo.png]]
 
+[[Download]] | [[Documentation]] | [[ChangeLog]] | [[Development]] | [[ToDo]] | [[Links]]
+
 = News =
+
+=== 29 Sep 2011 ===
+
+Version 2.15 is release. New function +faccessat+(2) was added: it fixes +test -r+ command.
+The +popen+(3) function were reimplemented based on OpenBSD source to
+prevent some coredumps with newer GNU C Library.
 
 === 16 Dec 2010  ===
 
@@ -34,17 +42,6 @@ New version 2.10 is released. It fixes +lstat+(2), +readlink+(2) and +chroot+(2)
 === 7 Aug 2010 ===
 
 Project moved to [[GitHub|http://github.com/fakechroot/fakechroot]] repository (upstream source) and [[Launchpad|https://launchpad.net/fakechroot]] service (Debian and Ubuntu packages).
-
-=== 31 Mar 2009 ===
-
-New version 2.9 is released. It fixes +getpeername+(2), +getsockname+(2), +execve+(2), +chroot+(2), +mktemp+(2) functions. New functions were added: +futimesat+(2), +bindtextdomain+(3), +inotify_add_watch+(2). +make check+ command works as expected.
-
-= Wiki pages =
-
-* [[Download]]
-* [[Documentation]] / [[ChangeLog]]
-* [[Development]] / [[ToDo]]
-* [[Links]]
 
 = What is it? =
 
