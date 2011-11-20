@@ -47,9 +47,7 @@ Each test is launched with real chroot command (only if called as root privilege
 
 == Bug reporting ==
 
-Please report bugs via [[http://bugs.debian.org/]] against fakechroot package. You can send patches directly to dexter@debian.org, but the Debian BTS is prefered.
-
-The bugreports are available at [[http://bugs.debian.org/fakechroot]]
+Please report bugs via [[https://github.com/fakechroot/fakechroot/issues]] against fakechroot package. You can send patches directly to dexter@debian.org, but the GitHub Issues Tracker is prefered.
 
 == Patching ==
 
