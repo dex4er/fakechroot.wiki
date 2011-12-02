@@ -1,4 +1,9 @@
+ASAP:
+
 * unsetenv own reimplementation
+* example for symlink relocations
+
+Later:
 
 * Run binaries with changed ld.so linker
 
