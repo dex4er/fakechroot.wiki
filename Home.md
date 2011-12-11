@@ -11,9 +11,15 @@ packages without need for root privileges.
 
 = News =
 
+=== 11 Dec 2011 ===
+
+Version 2.16 is released. The fakechroot script loads additional environment settings from
+configuration directory (+--config-dir+ option). By default additional
+settings are provided for +chroot+(8) and +debootstrap+(8) commands. Wrapped +chroot+(8) command loads +ld.so.conf+ paths to +LD_LIBRARY_PATH+ environment variable. Fixes were made for +getpeeraddr+(3) and +getsockaddr+(3) functions.
+
 === 29 Sep 2011 ===
 
-Version 2.15 is release. New function +faccessat+(2) was added: it fixes +test -r+ command.
+Version 2.15 is released. New function +faccessat+(2) was added: it fixes +test -r+ command.
 The +popen+(3) function were reimplemented based on OpenBSD source to
 prevent some coredumps with newer GNU C Library.
 
