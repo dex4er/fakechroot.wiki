@@ -44,18 +44,6 @@ New version 2.12 is released. New function were made for +execlp+(3), +statfs+(2
 
 Wiki site moved to [[GitHub|http://github.com/fakechroot/fakechroot/wiki/Home]]
 
-=== 12 Sep 2010 ===
-
-New version 2.11 is released. Fixes were made for +getpeername+(2) and +getsockname+(2) functions: +host 127.0.0.1+ command currently is working. Fixes were made for +canonicalize_file_name+(3) function: +man-db+ command currently is working. New environment variable +FAKECHROOT_AF_UNIX_PATH+ defines an optional prefix for unix sockets. Better support for [[FreeBSD|http://www.freebsd.org/]] was made.
-
-=== 25 Aug 2010 ===
-
-New version 2.10 is released. It fixes +lstat+(2), +readlink+(2) and +chroot+(2) functions. New functions were added: +utimensat+(2), +linkat+(2), +mknodat+(2), +mkfifoat+(2), +readlinkat+(2), +symlinkat+(2), +popen+(3) and +system+(3). Compatibility were improved for +open+(2) and +scandir+(3) functions on the latest GNU libc. New +FAKECHROOT_CMD_SUBST+ environment variable handles a list of substituted commands. New scripts for fake +ldd+ and +ldconfig+ are installed.
-
-=== 7 Aug 2010 ===
-
-Project moved to [[GitHub|http://github.com/fakechroot/fakechroot]] repository (upstream source) and [[Launchpad|https://launchpad.net/fakechroot]] service (Debian and Ubuntu packages).
-
 = How does it work? =
 
 fakechroot replaces more library functions (+chroot+(2), +open+(2), etc.) by ones
