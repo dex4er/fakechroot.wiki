@@ -1,6 +1,7 @@
 ![logo](http://fakechroot.alioth.debian.org/img/fakechroot_logo.png)
+---
 
-*Home* | [Download] | [Documentation] | [ChangeLog] | [Development] | [ToDo] | [Links]
+*Home* | [Download](Download) | [Documentation](Documentation) | [ChangeLog](ChangeLog) | [Development](Development) | [ToDo](ToDo) | [Links](Links)
 
 # What is it?
 
