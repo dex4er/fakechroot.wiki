@@ -1,7 +1,7 @@
 ![logo](http://fakechroot.alioth.debian.org/img/fakechroot_logo.png)
 ---
 
-*Home* | [[Download]] | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [[ChangeLog]] | [[Development]] | [[ToDo]] | [[Links]]
+*Home* | [[Download]] | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [[Development]] | [[ToDo]] | [[Links]]
 
 # What is it?
 
