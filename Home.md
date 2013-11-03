@@ -1,7 +1,7 @@
 ![logo](http://fakechroot.alioth.debian.org/img/fakechroot_logo.png)
 ---
 
-*Home* | [[Download]] | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [[Development]] | [[ToDo]] | [[Links]]
+**Home** | [Download](https://github.com/fakechroot/fakechroot/wiki/Download) | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [Development](https://github.com/fakechroot/fakechroot/wiki/Development) | [ToDo](https://github.com/fakechroot/fakechroot/wiki/Todo) | [Links](https://github.com/fakechroot/fakechroot/wiki/Links) | [![Build Status](https://travis-ci.org/dex4er/fakechroot.png?branch=master)](https://travis-ci.org/dex4er/fakechroot)
 
 # What is it?
 
@@ -14,43 +14,34 @@ packages without need for root privileges.
 
 ### 11 Dec 2011
 
-Version 2.16 is released. The fakechroot script loads additional environment settings from
-configuration directory (`--config-dir` option). By default additional
-settings are provided for `chroot`(8) and `debootstrap`(8) commands. Wrapped `chroot`(8) command loads `ld.so.conf` paths to `LD_LIBRARY_PATH` environment variable. Fixes were made for `getpeeraddr`(3) and `getsockaddr`(3) functions.
+Version 2.16 is released. The fakechroot script loads additional environment
+settings from configuration directory (`--config-dir` option). By default
+additional settings are provided for `chroot`(8) and `debootstrap`(8)
+commands. Wrapped `chroot`(8) command loads `ld.so.conf` paths to
+`LD_LIBRARY_PATH` environment variable. Fixes were made for `getpeeraddr`(3)
+and `getsockaddr`(3) functions.
 
 ### 29 Sep 2011
 
-Version 2.15 is released. New function `faccessat`(2) was added: it fixes `test -r` command.
-The `popen`(3) function were reimplemented based on OpenBSD source to
-prevent some coredumps with newer GNU C Library.
+Version 2.15 is released. New function `faccessat`(2) was added: it fixes
+`test -r` command. The `popen`(3) function were reimplemented based on OpenBSD
+source to prevent some coredumps with newer GNU C Library.
 
 ### 16 Dec 2010
 
-Version 2.14 is released. The source code was refactored: all functions was moved to separated files.
-The `opendir`(3) function is compiled only if it doesn't call other function
-internally.  It fixes `opendir`(3), `fts_open`(3) and `ftw`(3) functions.
-The `fts_*`(3) functions were reimplemented based on OpenBSD source.
-The `__opendir2`(3) function was reimplemented based on FreeBSD source.
-Fixes were made for older GNU C Library.
-
-### 29 Nov 2010
-
-New version 2.13 is released. Fixes were made for `realpath`(3) and `ftw`(3) functions. `apt-ftparchive` command currently is working. Fixes were made for `canonicalize_file_name`(3), `ftw64`(3), `nftw`(3) and `nftw64`(3) functions. New functions `fts_children`(3) and `fts_read`(3) were added. Lazy dynamic symbol loading was implemented.
-
-### 10 Nov 2010
-
-New version 2.12 is released. New function were made for `execlp`(3), `statfs`(2) and `statvfs`(2) functions. Better support for GNU/kFreeBSD was made.
-
-### 2 Nov 2010
-
-Wiki site moved to [[GitHub|http://github.com/fakechroot/fakechroot/wiki/Home]]
+Version 2.14 is released. The source code was refactored: all functions was
+moved to separated files. The `opendir`(3) function is compiled only if it
+doesn't call other function internally.  It fixes `opendir`(3), `fts_open`(3)
+and `ftw`(3) functions. The `fts_*`(3) functions were reimplemented based on
+OpenBSD source. The `__opendir2`(3) function was reimplemented based on
+FreeBSD source. Fixes were made for older GNU C Library.
 
 # How does it work?
 
-fakechroot replaces more library functions (`chroot`(2), `open`(2), etc.) by ones
-that simulate the effect the real library functions would have had, had the
-user really been in chroot.  These wrapper functions are in a shared library
-`/usr/lib/fakechroot/libfakechroot.so` which is loaded through the
+fakechroot replaces more library functions (`chroot`(2), `open`(2), etc.) by
+ones that simulate the effect the real library functions would have had, had
+the user really been in chroot.  These wrapper functions are in a shared
+library `/usr/lib/fakechroot/libfakechroot.so` which is loaded through the
 `LD_PRELOAD` mechanism of the dynamic loader.  (See `ld.so`(8))
 
 In fake chroot you can install Debian bootstrap with `debootstrap
