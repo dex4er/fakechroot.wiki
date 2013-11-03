@@ -64,3 +64,4 @@ fakechroot had found another purposes:
 * to be a supporter for [Apport](https://wiki.ubuntu.com/Apport) retracer 
 * to be a supporter for [libguestfs tools](http://libguestfs.org/) for accessing and modifying virtual machine disk images 
 * to be a part of [Slind](https://www.slind.org/Main_Page) - a minimal Debian-based distro for embedded devices as libfakechroot-cross project
+* to be a part of [cuntubuntu](https://play.google.com/store/apps/details?id=com.cuntubuntu) - Ubuntu for Android without root
