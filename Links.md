@@ -6,5 +6,7 @@
 * Klik wiki page about fakechroot: http://klik.atekon.de/wiki/index.php/Fakechroot
 * Klik's links: http://code.google.com/p/klikclient/wiki/Fakechroot
 * Slind's fork of fakechroot: http://git.slind.org/git?p=fakechroot-cross.git;a=summary
-* Freshmeat: http://freshmeat.net/projects/fakechroot/
+* Freecode: http://freshmeat.net/projects/fakechroot/
 * Note about security: http://kitenet.net/~joey/blog/entry/fakechroot_warning_label/
+* Debian Bugs: http://bugs.debian.org/src:fakechroot
+* Ubuntu Bugs: https://launchpad.net/ubuntu/+bugs?field.searchtext=fakechroot
