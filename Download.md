@@ -4,6 +4,10 @@ Git repository
 The Git repository is hosted on [GitHub](http://github.com/) service and is available as http://github.com/fakechroot/fakechroot repository.
 
 The easiest way is to use `git clone` command:
+![logo](http://fakechroot.alioth.debian.org/img/fakechroot_logo.png)
+---
+
+[Home](https://github.com/dex4er/fakechroot/wiki) | **Download** | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [Development](https://github.com/fakechroot/fakechroot/wiki/Development) | [ToDo](https://github.com/fakechroot/fakechroot/wiki/Todo) | [Links](https://github.com/fakechroot/fakechroot/wiki/Links)
 
 ```console
     $ git clone git://github.com/fakechroot/fakechroot.git
