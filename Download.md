@@ -18,9 +18,12 @@ Upstream tarballs
 
 The upstream tarballs are available at
 
+http://github.com/dex4er/fakechroot/releases
+
+The previous versions are also available at
+
 http://github.com/fakechroot/fakechroot/downloads
 
-as prepared packages.
 
 Packages
 ========
