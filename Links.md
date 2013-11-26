@@ -5,6 +5,7 @@
 
 * Klik wiki page about fakechroot: http://klik.atekon.de/wiki/index.php/Fakechroot
 * Klik's links: http://code.google.com/p/klikclient/wiki/Fakechroot
+* Portable Apps for Linux: https://code.google.com/p/pafl/
 * Slind's fork of fakechroot: http://git.slind.org/git?p=fakechroot-cross.git;a=summary
 * Freecode: http://freshmeat.net/projects/fakechroot/
 * Note about security: http://kitenet.net/~joey/blog/entry/fakechroot_warning_label/
