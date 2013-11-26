@@ -67,3 +67,8 @@ It can be installed with yum:
 ```console
  $ yum install fakechroot
 ```
+
+Gentoo
+------
+
+The official packages: http://packages.gentoo.org/package/sys-apps/fakechroot
