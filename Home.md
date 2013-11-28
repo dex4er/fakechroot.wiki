@@ -34,6 +34,9 @@ An example session
 ==================
 
 ```sh
+$ id
+uid=1000(dexter) gid=1000(dexter) groups=1000(dexter)
+
 $ fakechroot fakeroot debootstrap sid /tmp/sid
 I: Retrieving Release 
 I: Retrieving Release.gpg 
