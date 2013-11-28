@@ -33,7 +33,7 @@ user's account.
 An example session
 ==================
 
-```
+```sh
 $ id
 uid=1000(dexter) gid=1000(dexter) groups=1000(dexter)
 
