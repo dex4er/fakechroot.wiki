@@ -4,6 +4,7 @@
 [Home](https://github.com/dex4er/fakechroot/wiki) | [Download](https://github.com/dex4er/fakechroot/wiki/Download) | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [Development](https://github.com/fakechroot/fakechroot/wiki/Development) | [ToDo](https://github.com/fakechroot/fakechroot/wiki/Todo) | **Links**
 
 * Alioth project: https://alioth.debian.org/projects/fakechroot/
+* Git repository on Alioth: https://alioth.debian.org/scm/browser.php?group_id=30083
 * Klik wiki page about fakechroot: http://klik.atekon.de/wiki/index.php/Fakechroot
 * Klik's links: http://code.google.com/p/klikclient/wiki/Fakechroot
 * Portable Apps for Linux: https://code.google.com/p/pafl/
