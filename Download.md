@@ -72,3 +72,8 @@ Gentoo
 ------
 
 The official packages: http://packages.gentoo.org/package/sys-apps/fakechroot
+
+Arch
+----
+
+The official packages: https://www.archlinux.org/packages/extra/x86_64/fakechroot/
