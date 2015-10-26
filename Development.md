@@ -26,12 +26,33 @@ First you need to run `./autogen.sh` script to get correct `./configure`.
 Testing
 =======
 
-The tests are located at [test/t](http://github.com/fakechroot/fakechroot/tree/master/test/t) directory and can be launched with `make check` command in source root directory.
-
-The test scripts generate output compatible with TAP protocol, so can be also launched with `prove` command:
+The tests are located at [test/t](http://github.com/fakechroot/fakechroot/tree/master/test/t) directory and can be launched with `make check` command in source root directory:
 
 ```console
-    test$ prove t
+    master$ make check
+    PASS: t/chroot.t
+    PASS: t/cmd-subst.t
+    PASS: t/escape-nested-chroot.t
+    PASS: t/pwd.t
+    PASS: t/touch.t
+    ============================================================================
+    Testsuite summary for fakechroot 2.18
+    ============================================================================
+    # TOTAL: 5
+    # PASS:  5
+    # SKIP:  0
+    # XFAIL: 0
+    # FAIL:  0
+    # XPASS: 0
+    # ERROR: 0
+    ============================================================================
+
+```
+
+The test scripts generate output compatible with TAP protocol, so can be also launched with `prove` command (or `make test` command if `prove` is already installed; it falls back to simple `make check` otherwise):
+
+```console
+    master$ make test
     t/chroot.t ................ ok   
     t/cmd-subst.t ............. ok   
     t/escape-nested-chroot.t .. ok     
