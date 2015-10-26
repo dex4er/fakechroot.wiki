@@ -49,10 +49,10 @@ The tests are located at [test/t](http://github.com/fakechroot/fakechroot/tree/m
 
 ```
 
-The test scripts generate output compatible with TAP protocol, so can be also launched with `prove` command (or `make test` command if `prove` is already installed; it falls back to simple `make check` otherwise):
+The test scripts generate output compatible with TAP protocol, so can be also launched with `prove` command (or `make test` command if `prove` is already installed; it falls back to simple `make check` otherwise). Additional flags for `prove` can be set with `PROVEFLAGS` variable.
 
 ```console
-    master$ make test
+    master$ make test PROVEFLAGS=-j8
     t/chroot.t ................ ok   
     t/cmd-subst.t ............. ok   
     t/escape-nested-chroot.t .. ok     
