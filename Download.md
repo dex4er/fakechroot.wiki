@@ -10,7 +10,7 @@ The Git repository is hosted on [GitHub](http://github.com/) service and is avai
 
 The easiest way is to use `git clone` command:
 ```console
-    $ git clone git://github.com/fakechroot/fakechroot.git
+    $ git clone https://github.com/dex4er/fakechroot
 ```
 
 Upstream tarballs
@@ -18,11 +18,11 @@ Upstream tarballs
 
 The upstream tarballs are available at
 
-http://github.com/dex4er/fakechroot/releases
+https://github.com/dex4er/fakechroot/releases
 
 The previous versions are also available at
 
-http://github.com/fakechroot/fakechroot/downloads
+https://github.com/fakechroot/fakechroot/downloads
 
 
 Packages
@@ -39,11 +39,14 @@ It can be installed with apt-get:
  $ apt-get install fakechroot
 ```
 
-The source packages are developed as LaunchPad project at https://launchpad.net/fakechroot
-and can be downloaded with bazaar:
+The source packages are developed at https://github.com/dex4er/deb-fakechroot
+and can be built with `git-buildpackage` command:
 
 ```console
- $ bzr branch lp:fakechroot/sid
+ $ git clone https://github.com/dex4er/deb-fakechroot
+ $ git fetch origin +upstream:upstream
+ $ git fetch origin +pristine-tar:pristine-tar
+ $ git-buildpackage --git-builder="debuild -i'^\.git/|^\.gitignore$|^\.travis.yml$|^\.gbp\.conf$' -I" -uc -us
 ```
 
 Ubuntu
@@ -71,7 +74,7 @@ It can be installed with yum:
 Gentoo
 ------
 
-The official packages: http://packages.gentoo.org/package/sys-apps/fakechroot
+The official packages: https://admin.fedoraproject.org/pkgdb/package/fakechroot/
 
 Arch
 ----
