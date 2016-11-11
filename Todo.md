@@ -4,4 +4,4 @@
 [Home](https://github.com/dex4er/fakechroot/wiki) | [Download](https://github.com/dex4er/fakechroot/wiki/Download) | [Documentation](https://github.com/fakechroot/fakechroot/blob/master/man/fakechroot.pod) | [ChangeLog](https://github.com/fakechroot/fakechroot/blob/master/NEWS.md) | [Development](https://github.com/fakechroot/fakechroot/wiki/Development) | **ToDo** | [Links](https://github.com/fakechroot/fakechroot/wiki/Links)
 
 - [ ] Tests, tests, tests :)
-- [ ] Packaging for Debian
+- [x] Packaging for Debian (https://github.com/dex4er/deb-fakechroot)
