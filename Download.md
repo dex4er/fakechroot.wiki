@@ -63,7 +63,7 @@ It can be installed with apt-get:
 Fedora
 ------
 
-The official packages: https://admin.fedoraproject.org/pkgdb/package/rpms/fakechroot/
+The official packages: https://admin.fedoraproject.org/pkgdb/package/fakechroot/
 
 It can be installed with yum:
 
@@ -74,7 +74,7 @@ It can be installed with yum:
 Gentoo
 ------
 
-The official packages: https://admin.fedoraproject.org/pkgdb/package/fakechroot/
+The official packages: https://packages.gentoo.org/packages/sys-apps/fakechroot
 
 Arch
 ----
