@@ -63,7 +63,7 @@ It can be installed with apt-get:
 Fedora
 ------
 
-The official packages: https://admin.fedoraproject.org/pkgdb/acls/name/fakechroot
+The official packages: https://admin.fedoraproject.org/pkgdb/package/rpms/fakechroot/
 
 It can be installed with yum:
 
