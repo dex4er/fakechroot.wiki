@@ -20,9 +20,9 @@ How does it work?
 fakechroot replaces some libc library functions (`chroot`(2), `open`(2), etc.)
 by ones that simulate the effect of being called with root privileges.
 
-These wrapper functions are in a shared library
-`/usr/lib/fakechroot/libfakechroot.so` which is loaded through the
-`LD_PRELOAD` mechanism of the dynamic loader.  (See `ld.so`(8))
+These wrapper functions are in a shared library `libfakechroot.so` which is
+loaded through the `LD_PRELOAD` mechanism of the dynamic loader.  (See
+`ld.so`(8))
 
 In fake chroot you can install Debian bootstrap with `debootstrap` command. In
 this environment you can use i.e. `apt-get`(8) command to install another
@@ -38,8 +38,8 @@ $ id
 uid=1000(dexter) gid=1000(dexter) groups=1000(dexter)
 
 $ fakechroot fakeroot debootstrap sid /tmp/sid
-I: Retrieving Release 
-I: Retrieving Release.gpg 
+I: Retrieving Release
+I: Retrieving Release.gpg
 I: Checking Release signature
 ...
 I: Base system installed successfully.
@@ -72,7 +72,8 @@ Where is it used?
 
 fakechroot is mainly used as:
 
-* a variant of [debootstrap](http://code.erisian.com.au/Wiki/debootstrap), the tool which can set up new Debian or Ubuntu system.
+* a supporter for [debirf](http://cmrg.fifthhorseman.net/wiki/debirf), DEBian on Initial Ram Filesystem
+* a variant of [debootstrap](http://code.erisian.com.au/Wiki/debootstrap), the tool which can set up new Debian or Ubuntu system
 
 fakechroot had found another purposes:
 
@@ -80,5 +81,6 @@ fakechroot had found another purposes:
 * to be a supporter for [pbuilder](http://pbuilder.alioth.debian.org/) building system
 * to be a supporter for [Apport](https://wiki.ubuntu.com/Apport) retracer
 * to be a supporter for [libguestfs tools](http://libguestfs.org/) for accessing and modifying virtual machine disk images
-* to be a supporter for [febootstrap](http://et.redhat.com/~rjones/febootstrap/), the tool which can set up new Fedora system.
+* to be a supporter for [febootstrap](http://et.redhat.com/~rjones/febootstrap/), the tool which can set up new Fedora system
 * to be a part of [cuntubuntu](https://play.google.com/store/apps/details?id=com.cuntubuntu) - Ubuntu for Android without root
+* to be a supporter for [selenium-chroot](https://github.com/gagern/selenium-chroot) setup
