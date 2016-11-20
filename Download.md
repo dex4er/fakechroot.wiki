@@ -46,7 +46,7 @@ and can be built with `git-buildpackage` command:
  $ git clone https://github.com/dex4er/deb-fakechroot
  $ git fetch origin +upstream:upstream
  $ git fetch origin +pristine-tar:pristine-tar
- $ gbp buildpackage --git-builder="debuild -i'^\.git/|^\.gitignore$|^\.travis.yml$|^\.gbp\.conf$' -I" -uc -us
+ $ gbp buildpackage -uc -us
 ```
 
 Ubuntu
