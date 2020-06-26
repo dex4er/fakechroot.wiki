@@ -10,7 +10,7 @@ The Git repository is hosted on [GitHub](http://github.com/) service and is avai
 
 The easiest way is to use `git clone` command:
 ```console
-    $ git clone https://github.com/dex4er/fakechroot
+    $ git clone --depth 1 https://github.com/dex4er/fakechroot
 ```
 
 Upstream tarballs
