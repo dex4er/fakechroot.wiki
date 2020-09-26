@@ -84,3 +84,4 @@ fakechroot had found another purposes:
 * to be a supporter for [febootstrap](http://et.redhat.com/~rjones/febootstrap/), the tool which can set up new Fedora system
 * to be a part of [cuntubuntu](https://play.google.com/store/apps/details?id=com.cuntubuntu) - Ubuntu for Android without root
 * to be a supporter for [selenium-chroot](https://github.com/gagern/selenium-chroot) setup
+* to be a supporter for [udocker](https://github.com/indigo-dc/udocker), a tool to execute simple docker containers without root privileges
