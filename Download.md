@@ -60,6 +60,17 @@ It can be installed with apt-get:
  $ apt-get install fakechroot
 ```
 
+openSUSE
+------
+
+The official packages: https://software.opensuse.org/package/fakechroot
+
+It can be installed with zypper:
+
+```console
+ $ zypper install fakechroot
+```
+
 Fedora
 ------
 
